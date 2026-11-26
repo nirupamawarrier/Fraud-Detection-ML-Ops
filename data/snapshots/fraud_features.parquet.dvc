@@ -1,0 +1,5 @@
+outs:
+- md5: 483074277bb7f20691cf1c414c56cff6
+  size: 317997
+  hash: md5
+  path: fraud_features.parquet
